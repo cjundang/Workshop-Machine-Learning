@@ -1,0 +1,11 @@
+test,passed
+Valid house,True
+Zero width,True
+Negative width,True
+Fractional bedrooms,True
+NaN,True
+Unknown location,True
+House outside range,True
+Network consistency,True
+Network missing,True
+Network outside range,True
